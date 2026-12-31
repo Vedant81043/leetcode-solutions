@@ -1,0 +1,1 @@
+SELECT product_id FROM products Where low_fats="Y" AND recyclable="Y";
